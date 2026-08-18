@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="hin",NAME="Hindi",DEFAULT=YES,AUTOSELECT=YES,URI="https://raw.githubusercontent.com/manveerspill/cb5924e37dda03c1/refs/heads/master/audio_0/github_playlist.m3u8?_cb=1787061889"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="eng",NAME="English",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/manveerspill/cb5924e37dda03c1/refs/heads/master/audio_1/github_playlist.m3u8?_cb=1787061889"
+#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=960x720,AUDIO="audio-group"
+github_playlist.m3u8?_cb=1787061889
